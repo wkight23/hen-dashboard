@@ -1,20 +1,20 @@
 {
- "fetchedUTC": "2026-12-05T03:03:19.701411Z",
- "latestSCED": "2026-12-04T19:55:21",
- "intervalsInWindow": 11,
+ "fetchedUTC": "2026-12-05T11:45:13.612858Z",
+ "latestSCED": "2026-12-05T04:55:19",
+ "intervalsInWindow": 12,
  "constraints": [
   {
-   "name": "6945__A",
-   "contingency": "SRGRMGS5",
-   "from": "MGSES",
-   "to": "CATSW",
-   "kv": 345.0,
-   "shadowPrice": 192.2697,
-   "maxShadowPrice": 307.12183,
-   "intervalsBinding": 10,
+   "name": "BRUNI_69_1",
+   "contingency": "SLAQLOB8",
+   "from": "BRUNI",
+   "to": "BRUNI",
+   "kv": 138.0,
+   "shadowPrice": 156.47729,
+   "maxShadowPrice": 221.16422,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 1412.6,
-   "flow": 1412.6
+   "limit": 35.8,
+   "flow": 35.8
   },
   {
    "name": "CKT_3124_1",
@@ -22,12 +22,25 @@
    "from": "STP",
    "to": "HLJ",
    "kv": 345.0,
-   "shadowPrice": 26.27838,
-   "maxShadowPrice": 69.55209,
-   "intervalsBinding": 11,
+   "shadowPrice": 40.66877,
+   "maxShadowPrice": 50.90673,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 1199.3,
-   "flow": 1199.3
+   "limit": 1199.5,
+   "flow": 1199.5
+  },
+  {
+   "name": "SNGXGC75_1",
+   "contingency": "DJEWSNG5",
+   "from": "GIBCRK",
+   "to": "SNG",
+   "kv": 345.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 1759.8,
+   "flow": 1372.4
   },
   {
    "name": "R5_S2_1_1",
@@ -35,51 +48,25 @@
    "from": "HOWARD",
    "to": "CAGNON",
    "kv": 345.0,
-   "shadowPrice": 23.9555,
-   "maxShadowPrice": 54.23308,
-   "intervalsBinding": 11,
-   "bindingNow": true,
-   "limit": 1185.7,
-   "flow": 1185.7
-  },
-  {
-   "name": "E1_R2_1",
-   "contingency": "DCALBEC8",
-   "from": "R2",
-   "to": "E1",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 35.13335,
-   "intervalsBinding": 11,
-   "bindingNow": true,
-   "limit": 275.0,
-   "flow": 216.6
-  },
-  {
-   "name": "PALOAL_TITAN_1_1",
-   "contingency": "SSTILOM8",
-   "from": "TITAN_SU",
-   "to": "PALOALTO",
-   "kv": 138.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
-   "intervalsBinding": 11,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 198.2,
-   "flow": 169.9
+   "limit": 1187.0,
+   "flow": 1059.7
   },
   {
-   "name": "6437__F",
-   "contingency": "DSCOFAR5",
-   "from": "SCRCV",
-   "to": "KNAPP",
-   "kv": 138.0,
+   "name": "ATSO_SONR1_1",
+   "contingency": "SCARFRI8",
+   "from": "SONR",
+   "to": "ATSO",
+   "kv": 69.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
-   "intervalsBinding": 11,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 243.3,
-   "flow": 206.4
+   "limit": 37.4,
+   "flow": 33.5
   },
   {
    "name": "BERGHE_AT1L",
@@ -89,10 +76,49 @@
    "kv": 1.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 368.8,
+   "flow": 231.0
+  },
+  {
+   "name": "G138_15_1",
+   "contingency": "SWCOWCO8",
+   "from": "ANGLETON",
+   "to": "WCOLLOCL",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
    "intervalsBinding": 11,
    "bindingNow": true,
-   "limit": 367.3,
-   "flow": 359.3
+   "limit": 208.9,
+   "flow": 20.7
+  },
+  {
+   "name": "6945__A",
+   "contingency": "SRGRMGS5",
+   "from": "MGSES",
+   "to": "CATSW",
+   "kv": 345.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 21.78551,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 1461.4,
+   "flow": 1397.4
+  },
+  {
+   "name": "ARGENTA_AMATH_1",
+   "contingency": "SKITGEO9",
+   "from": "MATHIS",
+   "to": "ARGENTA",
+   "kv": 69.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 68.7,
+   "flow": 63.6
   },
   {
    "name": "941__C",
@@ -102,23 +128,10 @@
    "kv": 138.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
-   "intervalsBinding": 11,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 262.4,
-   "flow": 246.3
-  },
-  {
-   "name": "NUECES_WHITE_2_1",
-   "contingency": "SMAYWHI8",
-   "from": "NUECES_B",
-   "to": "WHITE_PT",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0.68158,
-   "intervalsBinding": 11,
-   "bindingNow": true,
-   "limit": 259.7,
-   "flow": 248.3
+   "limit": 262.8,
+   "flow": 252.6
   }
  ]
 }
