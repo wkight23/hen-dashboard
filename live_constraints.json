@@ -1,20 +1,85 @@
 {
- "fetchedUTC": "2026-12-10T04:45:17.906081Z",
- "latestSCED": "2026-12-09T21:55:18",
+ "fetchedUTC": "2026-12-10T20:18:31.207024Z",
+ "latestSCED": "2026-12-10T13:55:17",
  "intervalsInWindow": 12,
  "constraints": [
   {
-   "name": "6945__A",
-   "contingency": "SRGRMGS5",
-   "from": "MGSES",
-   "to": "CATSW",
-   "kv": 345.0,
-   "shadowPrice": 1.78593,
-   "maxShadowPrice": 1.78593,
+   "name": "UVALDE",
+   "contingency": "BASE CASE",
+   "from": "",
+   "to": "",
+   "kv": 0.0,
+   "shadowPrice": 15.05731,
+   "maxShadowPrice": 16.64418,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 1484.3,
-   "flow": 1484.3
+   "limit": 275.4,
+   "flow": 275.4
+  },
+  {
+   "name": "BCVPSA03_A",
+   "contingency": "DDNKPSA8",
+   "from": "PSA",
+   "to": "BCV",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 478.0,
+   "flow": 403.7
+  },
+  {
+   "name": "6429__D",
+   "contingency": "DMTSCOS5",
+   "from": "ENCRT",
+   "to": "BRAND",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 423.1,
+   "flow": 375.2
+  },
+  {
+   "name": "890__E",
+   "contingency": "DVLSPAC5",
+   "from": "BNMSW",
+   "to": "BNMNW",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 209.1,
+   "flow": 186.1
+  },
+  {
+   "name": "SNDSW_MR1H",
+   "contingency": "MSNDWCR5",
+   "from": "SNDSW",
+   "to": "SNDSW",
+   "kv": 345.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 744.4,
+   "flow": 739.8
+  },
+  {
+   "name": "BENTS_FRTER_1B_1",
+   "contingency": "MKNGSTE5",
+   "from": "FRONTERA",
+   "to": "S_MISSIN",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 213.0,
+   "flow": 176.2
   }
  ]
 }
