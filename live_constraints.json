@@ -1,20 +1,33 @@
 {
- "fetchedUTC": "2026-12-19T07:43:18.646857Z",
- "latestSCED": "2026-12-19T00:55:20",
+ "fetchedUTC": "2026-12-19T13:36:40.229009Z",
+ "latestSCED": "2026-12-19T06:55:27",
  "intervalsInWindow": 12,
  "constraints": [
   {
-   "name": "LPLMK_LPLNE_1",
-   "contingency": "SBWDDBM5",
-   "from": "LPLMK",
-   "to": "LPLNE",
-   "kv": 115.0,
-   "shadowPrice": 614.99829,
-   "maxShadowPrice": 620.21881,
+   "name": "SNYDR_FMR1",
+   "contingency": "SSNYCGR8",
+   "from": "SNYDR",
+   "to": "SNYDR",
+   "kv": 138.0,
+   "shadowPrice": 232.15356,
+   "maxShadowPrice": 245.85368,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 217.7,
-   "flow": 217.7
+   "limit": 61.6,
+   "flow": 61.6
+  },
+  {
+   "name": "6240__C",
+   "contingency": "DMTSCOS5",
+   "from": "SACRC",
+   "to": "DPCRK",
+   "kv": 138.0,
+   "shadowPrice": 28.30923,
+   "maxShadowPrice": 92.69645,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 264.6,
+   "flow": 264.6
   },
   {
    "name": "CKT_963_1",
@@ -22,12 +35,12 @@
    "from": "GARFIELD",
    "to": "EASTONPA",
    "kv": 138.0,
-   "shadowPrice": 17.2634,
-   "maxShadowPrice": 18.05349,
+   "shadowPrice": 16.22207,
+   "maxShadowPrice": 16.22207,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 479.4,
-   "flow": 479.4
+   "limit": 479.8,
+   "flow": 479.8
   },
   {
    "name": "CKT_949_1",
@@ -39,34 +52,21 @@
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 419.1,
-   "flow": 403.5
+   "limit": 419.4,
+   "flow": 379.2
   },
   {
-   "name": "SGVSW_MR2H",
-   "contingency": "DWTRTRC5",
-   "from": "SGVSW",
-   "to": "SGVSW",
-   "kv": 345.0,
+   "name": "ASPM_CONA1_1",
+   "contingency": "DTKWDRD5",
+   "from": "ASPM",
+   "to": "CONA",
+   "kv": 69.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 748.1,
-   "flow": 586.1
-  },
-  {
-   "name": "MASN_XF1L",
-   "contingency": "DYELHE89",
-   "from": "MASN",
-   "to": "MASN",
-   "kv": 1.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 88.5,
-   "flow": 78.4
+   "limit": 29.4,
+   "flow": 24.2
   },
   {
    "name": "CKT_1040_1",
@@ -78,21 +78,21 @@
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 474.5,
-   "flow": 459.3
+   "limit": 475.9,
+   "flow": 458.9
   },
   {
-   "name": "LENSW_PUTN2_1",
-   "contingency": "SCISPUT8",
-   "from": "LENSW",
-   "to": "PUTN",
-   "kv": 138.0,
+   "name": "LPLMK_LPLNE_1",
+   "contingency": "SBWDDBM5",
+   "from": "LPLMK",
+   "to": "LPLNE",
+   "kv": 115.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 85.9,
-   "flow": 77.1
+   "limit": 217.7,
+   "flow": 183.7
   }
  ]
 }
