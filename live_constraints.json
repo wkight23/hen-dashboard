@@ -1,6 +1,6 @@
 {
- "fetchedUTC": "2026-12-20T08:10:13.228559Z",
- "latestSCED": "2026-12-20T01:55:18",
+ "fetchedUTC": "2026-12-20T14:25:34.168639Z",
+ "latestSCED": "2026-12-20T07:55:16",
  "intervalsInWindow": 12,
  "constraints": [
   {
@@ -9,38 +9,12 @@
    "from": "SNYDR",
    "to": "SNYDR",
    "kv": 138.0,
-   "shadowPrice": 164.5304,
-   "maxShadowPrice": 173.0835,
+   "shadowPrice": 200.06755,
+   "maxShadowPrice": 212.05284,
    "intervalsBinding": 12,
    "bindingNow": true,
    "limit": 61.5,
    "flow": 61.5
-  },
-  {
-   "name": "BLESSING_1382",
-   "contingency": "DSTPREF5",
-   "from": "BLESSING",
-   "to": "BLESSING",
-   "kv": 345.0,
-   "shadowPrice": 41.01565,
-   "maxShadowPrice": 58.92277,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 424.2,
-   "flow": 424.2
-  },
-  {
-   "name": "ATSO_SONR1_1",
-   "contingency": "SCARFRI8",
-   "from": "SONR",
-   "to": "ATSO",
-   "kv": 69.0,
-   "shadowPrice": 25.64339,
-   "maxShadowPrice": 25.64339,
-   "intervalsBinding": 1,
-   "bindingNow": true,
-   "limit": 37.7,
-   "flow": 37.7
   },
   {
    "name": "CKT_963_1",
@@ -48,25 +22,25 @@
    "from": "GARFIELD",
    "to": "EASTONPA",
    "kv": 138.0,
-   "shadowPrice": 0.60494,
-   "maxShadowPrice": 1.5844,
+   "shadowPrice": 4.57412,
+   "maxShadowPrice": 6.00188,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 479.1,
-   "flow": 479.1
+   "limit": 479.4,
+   "flow": 479.4
   },
   {
-   "name": "GREENL_WEAVER1_1",
-   "contingency": "SBIGV_D8",
-   "from": "WEAVERRD",
-   "to": "GREENLK",
-   "kv": 69.0,
+   "name": "BLESSING_1382",
+   "contingency": "DSTPREF5",
+   "from": "BLESSING",
+   "to": "BLESSING",
+   "kv": 345.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 35.3,
-   "flow": 34.1
+   "limit": 424.8,
+   "flow": 398.2
   },
   {
    "name": "BLESSING_1382",
@@ -78,8 +52,34 @@
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 424.5,
-   "flow": 372.2
+   "limit": 425.2,
+   "flow": 339.1
+  },
+  {
+   "name": "GREENL_WEAVER1_1",
+   "contingency": "SBIGV_D8",
+   "from": "WEAVERRD",
+   "to": "GREENLK",
+   "kv": 69.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 36.2,
+   "flow": 28.4
+  },
+  {
+   "name": "ATSO_SONR1_1",
+   "contingency": "SCARFRI8",
+   "from": "SONR",
+   "to": "ATSO",
+   "kv": 69.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 37.7,
+   "flow": 28.0
   }
  ]
 }
