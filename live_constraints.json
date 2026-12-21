@@ -1,47 +1,8 @@
 {
- "fetchedUTC": "2026-12-21T00:53:01.725511Z",
- "latestSCED": "2026-12-20T17:55:20",
+ "fetchedUTC": "2026-12-21T06:32:50.524612Z",
+ "latestSCED": "2026-12-20T23:55:17",
  "intervalsInWindow": 12,
  "constraints": [
-  {
-   "name": "6945__A",
-   "contingency": "SRGRMGS5",
-   "from": "MGSES",
-   "to": "CATSW",
-   "kv": 345.0,
-   "shadowPrice": 51.01593,
-   "maxShadowPrice": 51.01593,
-   "intervalsBinding": 8,
-   "bindingNow": true,
-   "limit": 1356.5,
-   "flow": 1356.5
-  },
-  {
-   "name": "CKT_963_1",
-   "contingency": "SGARGA35",
-   "from": "GARFIELD",
-   "to": "EASTONPA",
-   "kv": 138.0,
-   "shadowPrice": 13.15759,
-   "maxShadowPrice": 14.86119,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 479.5,
-   "flow": 479.5
-  },
-  {
-   "name": "CKT_1040_1",
-   "contingency": "SGARGA35",
-   "from": "EASTONPA",
-   "to": "HICROSS",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 474.7,
-   "flow": 458.2
-  },
   {
    "name": "BLESSING_1382",
    "contingency": "DSTPREF5",
@@ -52,21 +13,8 @@
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 424.3,
-   "flow": 367.9
-  },
-  {
-   "name": "1545__A",
-   "contingency": "SPRSTCO8",
-   "from": "FLTSW",
-   "to": "PRSSW",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 2.76102,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 263.5,
-   "flow": 260.9
+   "limit": 423.1,
+   "flow": 400.7
   }
  ]
 }
