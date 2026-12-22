@@ -1,6 +1,6 @@
 {
- "fetchedUTC": "2026-12-22T03:40:17.070967Z",
- "latestSCED": "2026-12-21T20:55:21",
+ "fetchedUTC": "2026-12-22T10:47:32.258282Z",
+ "latestSCED": "2026-12-22T03:55:20",
  "intervalsInWindow": 12,
  "constraints": [
   {
@@ -9,12 +9,12 @@
    "from": "SACRC",
    "to": "DPCRK",
    "kv": 138.0,
-   "shadowPrice": 135.95457,
-   "maxShadowPrice": 135.95457,
+   "shadowPrice": 153.20744,
+   "maxShadowPrice": 153.91321,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 243.8,
-   "flow": 243.8
+   "limit": 252.5,
+   "flow": 252.5
   },
   {
    "name": "6945__A",
@@ -22,12 +22,38 @@
    "from": "MGSES",
    "to": "CATSW",
    "kv": 345.0,
-   "shadowPrice": 89.91417,
-   "maxShadowPrice": 89.91417,
+   "shadowPrice": 86.38147,
+   "maxShadowPrice": 88.73193,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 1414.3,
-   "flow": 1414.3
+   "limit": 1461.8,
+   "flow": 1461.8
+  },
+  {
+   "name": "ATSO_SONR1_1",
+   "contingency": "SCARFRI8",
+   "from": "SONR",
+   "to": "ATSO",
+   "kv": 69.0,
+   "shadowPrice": 75.25738,
+   "maxShadowPrice": 75.25738,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 37.0,
+   "flow": 37.0
+  },
+  {
+   "name": "BRUNI_69_1",
+   "contingency": "SLAQLOB8",
+   "from": "BRUNI",
+   "to": "BRUNI",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 35.8,
+   "flow": 29.3
   },
   {
    "name": "WESTEX",
@@ -35,12 +61,25 @@
    "from": "",
    "to": "",
    "kv": 0.0,
-   "shadowPrice": 8.57253,
-   "maxShadowPrice": 14.82432,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 9339.6,
-   "flow": 9339.6
+   "limit": 9448.2,
+   "flow": 8575.6
+  },
+  {
+   "name": "SNYDR_FMR1",
+   "contingency": "SSNYCGR8",
+   "from": "SNYDR",
+   "to": "SNYDR",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 61.8,
+   "flow": 59.7
   },
   {
    "name": "35020__B",
@@ -52,21 +91,34 @@
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 1319.2,
-   "flow": 1236.7
+   "limit": 1317.2,
+   "flow": 1215.4
   },
   {
-   "name": "6240__C",
-   "contingency": "MTKWMGS5",
-   "from": "SACRC",
-   "to": "DPCRK",
-   "kv": 138.0,
+   "name": "WAPWLF64_A",
+   "contingency": "DSTPREF5",
+   "from": "WLF",
+   "to": "WAP",
+   "kv": 345.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 244.3,
-   "flow": 189.9
+   "limit": 1928.3,
+   "flow": 1699.0
+  },
+  {
+   "name": "BLESSI_PAVLOV1_1",
+   "contingency": "DSTPREF5",
+   "from": "BLESSING",
+   "to": "PAVLOV",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 53.51412,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 156.3,
+   "flow": 151.3
   },
   {
    "name": "BLESSING_1382",
@@ -75,37 +127,11 @@
    "to": "BLESSING",
    "kv": 345.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 34.1298,
+   "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 425.3,
-   "flow": 409.1
-  },
-  {
-   "name": "ATSO_SONR1_1",
-   "contingency": "SCARFRI8",
-   "from": "SONR",
-   "to": "ATSO",
-   "kv": 69.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 100.44619,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 37.3,
-   "flow": 37.2
-  },
-  {
-   "name": "CKT_963_1",
-   "contingency": "SGARLYT5",
-   "from": "GARFIELD",
-   "to": "EASTONPA",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0.02987,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 479.8,
-   "flow": 419.9
+   "limit": 425.8,
+   "flow": 396.0
   },
   {
    "name": "16050__B",
@@ -114,11 +140,11 @@
    "to": "HILGR",
    "kv": 138.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 350.67917,
+   "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 267.9,
-   "flow": 263.9
+   "limit": 281.1,
+   "flow": 258.0
   }
  ]
 }
