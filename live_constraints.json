@@ -1,6 +1,6 @@
 {
- "fetchedUTC": "2026-12-25T23:55:02.483007Z",
- "latestSCED": "2026-12-25T16:58:08",
+ "fetchedUTC": "2026-12-26T03:58:15.610120Z",
+ "latestSCED": "2026-12-25T20:55:18",
  "intervalsInWindow": 12,
  "constraints": [
   {
@@ -9,12 +9,64 @@
    "from": "CEDACA",
    "to": "BAKESW",
    "kv": 345.0,
-   "shadowPrice": 23.3413,
-   "maxShadowPrice": 88.99366,
+   "shadowPrice": 172.72769,
+   "maxShadowPrice": 172.72769,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 600.0,
-   "flow": 600.0
+   "limit": 588.0,
+   "flow": 588.0
+  },
+  {
+   "name": "BRUNI_69_1",
+   "contingency": "SLAQLOB8",
+   "from": "BRUNI",
+   "to": "BRUNI",
+   "kv": 138.0,
+   "shadowPrice": 77.40071,
+   "maxShadowPrice": 77.40071,
+   "intervalsBinding": 11,
+   "bindingNow": true,
+   "limit": 35.7,
+   "flow": 35.7
+  },
+  {
+   "name": "ATSO_SONR1_1",
+   "contingency": "SCARFRI8",
+   "from": "SONR",
+   "to": "ATSO",
+   "kv": 69.0,
+   "shadowPrice": 64.70786,
+   "maxShadowPrice": 64.70786,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 36.9,
+   "flow": 36.9
+  },
+  {
+   "name": "LCSES_MR1L",
+   "contingency": "SFBRTHS5",
+   "from": "LCSES",
+   "to": "LCSES",
+   "kv": 1.0,
+   "shadowPrice": 64.65606,
+   "maxShadowPrice": 64.65606,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 554.8,
+   "flow": 554.8
+  },
+  {
+   "name": "6240__C",
+   "contingency": "MUNISUN8",
+   "from": "SACRC",
+   "to": "DPCRK",
+   "kv": 138.0,
+   "shadowPrice": 29.67396,
+   "maxShadowPrice": 29.67396,
+   "intervalsBinding": 6,
+   "bindingNow": true,
+   "limit": 253.0,
+   "flow": 253.0
   },
   {
    "name": "WESTEX",
@@ -22,38 +74,12 @@
    "from": "",
    "to": "",
    "kv": 0.0,
-   "shadowPrice": 12.18256,
-   "maxShadowPrice": 12.18256,
+   "shadowPrice": 6.47224,
+   "maxShadowPrice": 9.19236,
    "intervalsBinding": 12,
    "bindingNow": true,
    "limit": 9231.0,
    "flow": 9231.0
-  },
-  {
-   "name": "35045__A",
-   "contingency": "MBULNAV5",
-   "from": "SAMSW",
-   "to": "FVLSW",
-   "kv": 345.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 79.77365,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 1152.6,
-   "flow": 1082.1
-  },
-  {
-   "name": "138_FTS_LNC_1",
-   "contingency": "DALASOA8",
-   "from": "FTST",
-   "to": "LEONCRK",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 11,
-   "bindingNow": true,
-   "limit": 260.2,
-   "flow": 106.6
   },
   {
    "name": "HHGTOM_1",
@@ -65,60 +91,21 @@
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 790.0,
-   "flow": 747.6
+   "limit": 774.2,
+   "flow": 744.7
   },
   {
-   "name": "MIDW_OZONA1_1",
-   "contingency": "SLGDSAP8",
-   "from": "MIDW",
-   "to": "OZONA",
-   "kv": 69.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 27.2,
-   "flow": 19.3
-  },
-  {
-   "name": "BENTS_FRTER_1B_1",
-   "contingency": "SBENS_M8",
-   "from": "FRONTERA",
-   "to": "S_MISSIN",
+   "name": "MAXWEL_WHITIN1_1",
+   "contingency": "BASE CASE",
+   "from": "MAXWELL",
+   "to": "WHITING",
    "kv": 138.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 212.6,
-   "flow": 14.8
-  },
-  {
-   "name": "SNDSW_MR1H",
-   "contingency": "MSNDWCR5",
-   "from": "SNDSW",
-   "to": "SNDSW",
-   "kv": 345.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 747.4,
-   "flow": 545.3
-  },
-  {
-   "name": "6945__A",
-   "contingency": "SRGRMGS5",
-   "from": "MGSES",
-   "to": "CATSW",
-   "kv": 345.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 1306.6,
-   "flow": 780.6
+   "limit": 175.4,
+   "flow": 98.7
   }
  ]
 }
