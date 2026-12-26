@@ -1,6 +1,6 @@
 {
- "fetchedUTC": "2026-12-26T16:41:23.183549Z",
- "latestSCED": "2026-12-26T09:55:17",
+ "fetchedUTC": "2026-12-26T20:28:14.921689Z",
+ "latestSCED": "2026-12-26T13:55:17",
  "intervalsInWindow": 12,
  "constraints": [
   {
@@ -9,25 +9,12 @@
    "from": "SNDSW",
    "to": "SNDSW",
    "kv": 345.0,
-   "shadowPrice": 89.18215,
-   "maxShadowPrice": 101.72177,
+   "shadowPrice": 82.18491,
+   "maxShadowPrice": 91.29741,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 743.0,
-   "flow": 743.0
-  },
-  {
-   "name": "35045__A",
-   "contingency": "MBULNAV5",
-   "from": "SAMSW",
-   "to": "FVLSW",
-   "kv": 345.0,
-   "shadowPrice": 66.34605,
-   "maxShadowPrice": 66.34605,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 1153.5,
-   "flow": 1153.5
+   "limit": 743.2,
+   "flow": 743.2
   },
   {
    "name": "MIDW_OZONA1_1",
@@ -35,12 +22,38 @@
    "from": "MIDW",
    "to": "OZONA",
    "kv": 69.0,
-   "shadowPrice": 47.3315,
-   "maxShadowPrice": 63.2603,
+   "shadowPrice": 77.80495,
+   "maxShadowPrice": 77.80495,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 25.8,
+   "flow": 25.8
+  },
+  {
+   "name": "35045__A",
+   "contingency": "MBULNAV5",
+   "from": "SAMSW",
+   "to": "FVLSW",
+   "kv": 345.0,
+   "shadowPrice": 75.46284,
+   "maxShadowPrice": 78.04798,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 1153.4,
+   "flow": 1153.4
+  },
+  {
+   "name": "138_FTS_LNC_1",
+   "contingency": "DALASOA8",
+   "from": "FTST",
+   "to": "LEONCRK",
+   "kv": 138.0,
+   "shadowPrice": 4.92054,
+   "maxShadowPrice": 12.41613,
    "intervalsBinding": 10,
    "bindingNow": true,
-   "limit": 25.4,
-   "flow": 25.4
+   "limit": 255.4,
+   "flow": 255.4
   },
   {
    "name": "6945__A",
@@ -48,77 +61,12 @@
    "from": "MGSES",
    "to": "CATSW",
    "kv": 345.0,
-   "shadowPrice": 7.52748,
-   "maxShadowPrice": 13.96333,
-   "intervalsBinding": 9,
-   "bindingNow": true,
-   "limit": 1382.2,
-   "flow": 1382.2
-  },
-  {
-   "name": "WESTEX",
-   "contingency": "BASE CASE",
-   "from": "",
-   "to": "",
-   "kv": 0.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
+   "shadowPrice": 2.69624,
+   "maxShadowPrice": 2.69624,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 9448.2,
-   "flow": 7876.6
-  },
-  {
-   "name": "6429__D",
-   "contingency": "DMTSCOS5",
-   "from": "ENCRT",
-   "to": "BRAND",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 8,
-   "bindingNow": true,
-   "limit": 430.7,
-   "flow": 387.6
-  },
-  {
-   "name": "35045__A",
-   "contingency": "DTCRTHS5",
-   "from": "SAMSW",
-   "to": "FVLSW",
-   "kv": 345.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 1153.1,
-   "flow": 1055.6
-  },
-  {
-   "name": "LCSES_MR1L",
-   "contingency": "SSAMFBR5",
-   "from": "LCSES",
-   "to": "LCSES",
-   "kv": 1.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 556.8,
-   "flow": 462.7
-  },
-  {
-   "name": "LCSES_MR1L",
-   "contingency": "SFBRTHS5",
-   "from": "LCSES",
-   "to": "LCSES",
-   "kv": 1.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 8.75864,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 557.4,
-   "flow": 505.5
+   "limit": 1306.0,
+   "flow": 1306.0
   },
   {
    "name": "SNDSW_MR1L",
@@ -131,7 +79,46 @@
    "intervalsBinding": 12,
    "bindingNow": true,
    "limit": 750.0,
-   "flow": 732.1
+   "flow": 732.5
+  },
+  {
+   "name": "WESTEX",
+   "contingency": "BASE CASE",
+   "from": "",
+   "to": "",
+   "kv": 0.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 9339.6,
+   "flow": 8878.6
+  },
+  {
+   "name": "505__B",
+   "contingency": "MBULNAV5",
+   "from": "FBRSW",
+   "to": "THSES",
+   "kv": 345.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 1282.4,
+   "flow": 1168.1
+  },
+  {
+   "name": "35045__A",
+   "contingency": "DTCRTHS5",
+   "from": "SAMSW",
+   "to": "FVLSW",
+   "kv": 345.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 1152.4,
+   "flow": 998.4
   }
  ]
 }
