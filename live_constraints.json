@@ -1,6 +1,6 @@
 {
- "fetchedUTC": "2026-12-26T03:58:15.610120Z",
- "latestSCED": "2026-12-25T20:55:18",
+ "fetchedUTC": "2026-12-26T10:50:41.006638Z",
+ "latestSCED": "2026-12-26T03:55:21",
  "intervalsInWindow": 12,
  "constraints": [
   {
@@ -9,8 +9,8 @@
    "from": "CEDACA",
    "to": "BAKESW",
    "kv": 345.0,
-   "shadowPrice": 172.72769,
-   "maxShadowPrice": 172.72769,
+   "shadowPrice": 138.06902,
+   "maxShadowPrice": 138.06902,
    "intervalsBinding": 12,
    "bindingNow": true,
    "limit": 588.0,
@@ -22,9 +22,9 @@
    "from": "BRUNI",
    "to": "BRUNI",
    "kv": 138.0,
-   "shadowPrice": 77.40071,
-   "maxShadowPrice": 77.40071,
-   "intervalsBinding": 11,
+   "shadowPrice": 25.14163,
+   "maxShadowPrice": 26.62557,
+   "intervalsBinding": 12,
    "bindingNow": true,
    "limit": 35.7,
    "flow": 35.7
@@ -35,38 +35,12 @@
    "from": "SONR",
    "to": "ATSO",
    "kv": 69.0,
-   "shadowPrice": 64.70786,
-   "maxShadowPrice": 64.70786,
+   "shadowPrice": 15.65372,
+   "maxShadowPrice": 15.65372,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 36.9,
-   "flow": 36.9
-  },
-  {
-   "name": "LCSES_MR1L",
-   "contingency": "SFBRTHS5",
-   "from": "LCSES",
-   "to": "LCSES",
-   "kv": 1.0,
-   "shadowPrice": 64.65606,
-   "maxShadowPrice": 64.65606,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 554.8,
-   "flow": 554.8
-  },
-  {
-   "name": "6240__C",
-   "contingency": "MUNISUN8",
-   "from": "SACRC",
-   "to": "DPCRK",
-   "kv": 138.0,
-   "shadowPrice": 29.67396,
-   "maxShadowPrice": 29.67396,
-   "intervalsBinding": 6,
-   "bindingNow": true,
-   "limit": 253.0,
-   "flow": 253.0
+   "limit": 36.3,
+   "flow": 36.3
   },
   {
    "name": "WESTEX",
@@ -74,8 +48,8 @@
    "from": "",
    "to": "",
    "kv": 0.0,
-   "shadowPrice": 6.47224,
-   "maxShadowPrice": 9.19236,
+   "shadowPrice": 11.55284,
+   "maxShadowPrice": 11.66019,
    "intervalsBinding": 12,
    "bindingNow": true,
    "limit": 9231.0,
@@ -92,20 +66,33 @@
    "intervalsBinding": 12,
    "bindingNow": true,
    "limit": 774.2,
-   "flow": 744.7
+   "flow": 748.4
   },
   {
-   "name": "MAXWEL_WHITIN1_1",
-   "contingency": "BASE CASE",
-   "from": "MAXWELL",
-   "to": "WHITING",
-   "kv": 138.0,
+   "name": "LCSES_MR1L",
+   "contingency": "SFBRTHS5",
+   "from": "LCSES",
+   "to": "LCSES",
+   "kv": 1.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 175.4,
-   "flow": 98.7
+   "limit": 555.9,
+   "flow": 523.2
+  },
+  {
+   "name": "6240__C",
+   "contingency": "MUNISUN8",
+   "from": "SACRC",
+   "to": "DPCRK",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 10,
+   "bindingNow": false,
+   "limit": 256.7,
+   "flow": 173.5
   }
  ]
 }
