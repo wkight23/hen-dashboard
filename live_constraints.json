@@ -1,46 +1,20 @@
 {
- "fetchedUTC": "2026-12-29T09:54:57.206205Z",
- "latestSCED": "2026-12-29T02:55:20",
+ "fetchedUTC": "2026-12-29T17:38:41.733082Z",
+ "latestSCED": "2026-12-29T10:55:19",
  "intervalsInWindow": 12,
  "constraints": [
   {
-   "name": "300__A",
-   "contingency": "DBIGKEN5",
-   "from": "TMPSW",
-   "to": "TMPCR",
-   "kv": 345.0,
-   "shadowPrice": 78.34819,
-   "maxShadowPrice": 90.24958,
+   "name": "LPLMK_LPLNE_1",
+   "contingency": "SBWDDBM5",
+   "from": "LPLMK",
+   "to": "LPLNE",
+   "kv": 115.0,
+   "shadowPrice": 127.25256,
+   "maxShadowPrice": 206.71362,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 1455.4,
-   "flow": 1455.4
-  },
-  {
-   "name": "941__C",
-   "contingency": "SENWSHK8",
-   "from": "ENWSW",
-   "to": "ENSSO",
-   "kv": 138.0,
-   "shadowPrice": 25.13149,
-   "maxShadowPrice": 25.13149,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 267.8,
-   "flow": 267.8
-  },
-  {
-   "name": "CORONA_AT4",
-   "contingency": "SSANFER8",
-   "from": "CORONA",
-   "to": "CORONA",
-   "kv": 138.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 48.9,
-   "flow": 46.5
+   "limit": 215.4,
+   "flow": 215.4
   },
   {
    "name": "BIGLAK_PHBL_T1_1",
@@ -48,25 +22,51 @@
    "from": "BIGLAKE",
    "to": "PHBL_TAP",
    "kv": 69.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 1864.34827,
+   "shadowPrice": 116.26752,
+   "maxShadowPrice": 2800.0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 36.6,
-   "flow": 33.7
+   "limit": 36.1,
+   "flow": 36.1
   },
   {
-   "name": "RAYBURN_69_2",
-   "contingency": "SFURMOU8",
-   "from": "RAYBURN",
-   "to": "RAYBURN",
+   "name": "AUSTRO_AT2L",
+   "contingency": "DAUSLOS5",
+   "from": "AUSTRO",
+   "to": "AUSTRO",
+   "kv": 1.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 477.4,
+   "flow": 474.3
+  },
+  {
+   "name": "PNHNDL",
+   "contingency": "BASE CASE",
+   "from": "",
+   "to": "",
+   "kv": 0.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 7,
+   "bindingNow": true,
+   "limit": 3939.7,
+   "flow": 3885.0
+  },
+  {
+   "name": "G138_15_1",
+   "contingency": "SWCOWCO8",
+   "from": "ANGLETON",
+   "to": "WCOLLOCL",
    "kv": 138.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
-   "intervalsBinding": 11,
+   "intervalsBinding": 6,
    "bindingNow": false,
-   "limit": 82.4,
-   "flow": 48.6
+   "limit": 211.0,
+   "flow": 8.2
   }
  ]
 }
