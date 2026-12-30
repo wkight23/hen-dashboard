@@ -1,8 +1,21 @@
 {
- "fetchedUTC": "2026-12-30T03:04:46.518221Z",
- "latestSCED": "2026-12-29T19:55:18",
- "intervalsInWindow": 11,
+ "fetchedUTC": "2026-12-30T10:34:13.743294Z",
+ "latestSCED": "2026-12-30T03:55:24",
+ "intervalsInWindow": 12,
  "constraints": [
+  {
+   "name": "BIGLAK_PHBL_T1_1",
+   "contingency": "SLGDSAP8",
+   "from": "BIGLAKE",
+   "to": "PHBL_TAP",
+   "kv": 69.0,
+   "shadowPrice": 95.6664,
+   "maxShadowPrice": 124.38074,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 36.7,
+   "flow": 36.7
+  },
   {
    "name": "LPLMK_LPLNE_1",
    "contingency": "SBWDDBM5",
@@ -10,24 +23,24 @@
    "to": "LPLNE",
    "kv": 115.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 534.81006,
-   "intervalsBinding": 11,
+   "maxShadowPrice": 359.50525,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 216.0,
-   "flow": 214.9
+   "limit": 216.1,
+   "flow": 203.7
   },
   {
-   "name": "BIGLAK_PHBL_T1_1",
-   "contingency": "SLGDSAP8",
-   "from": "BIGLAKE",
-   "to": "PHBL_TAP",
-   "kv": 69.0,
+   "name": "TREADW_YELWJC1_1",
+   "contingency": "DBIGKEN5",
+   "from": "TREADWEL",
+   "to": "YELWJCKT",
+   "kv": 138.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 1,
+   "maxShadowPrice": 21.90485,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 36.2,
-   "flow": 35.4
+   "limit": 209.9,
+   "flow": 207.1
   },
   {
    "name": "941__C",
@@ -37,36 +50,23 @@
    "kv": 138.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
-   "intervalsBinding": 11,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 267.2,
-   "flow": 260.9
+   "limit": 267.1,
+   "flow": 261.2
   },
   {
-   "name": "BIGLAK_PHBL_T1_1",
-   "contingency": "SFTLMES8",
-   "from": "BIGLAKE",
-   "to": "PHBL_TAP",
+   "name": "ATSO_SONR1_1",
+   "contingency": "SCARFRI8",
+   "from": "SONR",
+   "to": "ATSO",
    "kv": 69.0,
    "shadowPrice": 0.0,
    "maxShadowPrice": 0,
-   "intervalsBinding": 9,
+   "intervalsBinding": 1,
    "bindingNow": false,
-   "limit": 36.8,
-   "flow": 33.4
-  },
-  {
-   "name": "BLESSING_1382",
-   "contingency": "MSTPSTA5",
-   "from": "BLESSING",
-   "to": "BLESSING",
-   "kv": 345.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 0,
-   "intervalsBinding": 6,
-   "bindingNow": false,
-   "limit": 424.9,
-   "flow": 334.0
+   "limit": 37.7,
+   "flow": 29.3
   }
  ]
 }
