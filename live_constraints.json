@@ -1,33 +1,33 @@
 {
- "fetchedUTC": "2026-12-31T18:59:32.373142Z",
- "latestSCED": "2026-12-31T11:55:17",
+ "fetchedUTC": "2027-01-01T00:10:31.403184Z",
+ "latestSCED": "2026-12-31T17:55:17",
  "intervalsInWindow": 12,
  "constraints": [
   {
-   "name": "587__A",
-   "contingency": "DDHMLWS5",
-   "from": "ARGYL",
-   "to": "LWSVH",
-   "kv": 138.0,
-   "shadowPrice": 117.89517,
-   "maxShadowPrice": 117.89517,
+   "name": "MATWAP39_A",
+   "contingency": "DWPWFWP5",
+   "from": "MAT",
+   "to": "WAP",
+   "kv": 345.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 222.9,
-   "flow": 222.9
+   "limit": 1194.0,
+   "flow": 941.7
   },
   {
-   "name": "651__B",
-   "contingency": "SCMNCPS5",
-   "from": "CMNSW",
-   "to": "CMNTP",
-   "kv": 138.0,
-   "shadowPrice": 64.10825,
-   "maxShadowPrice": 87.28338,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 232.2,
-   "flow": 232.2
+   "name": "UVALDE",
+   "contingency": "BASE CASE",
+   "from": "",
+   "to": "",
+   "kv": 0.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 10,
+   "bindingNow": false,
+   "limit": 275.4,
+   "flow": 2.6
   },
   {
    "name": "WESTEX",
@@ -36,50 +36,11 @@
    "to": "",
    "kv": 0.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 7.24315,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 9354.4,
-   "flow": 9321.0
-  },
-  {
-   "name": "421__A",
-   "contingency": "DSALHUT5",
-   "from": "BCESW",
-   "to": "SNDSW",
-   "kv": 345.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 33.60595,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 1335.6,
-   "flow": 944.7
-  },
-  {
-   "name": "ATSO_SONR1_1",
-   "contingency": "SCARFRI8",
-   "from": "SONR",
-   "to": "ATSO",
-   "kv": 69.0,
-   "shadowPrice": 0.0,
-   "maxShadowPrice": 13.68762,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 37.6,
-   "flow": 36.4
-  },
-  {
-   "name": "35045__A",
-   "contingency": "MBULNAV5",
-   "from": "SAMSW",
-   "to": "FVLSW",
-   "kv": 345.0,
-   "shadowPrice": 0.0,
    "maxShadowPrice": 0,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 1151.9,
-   "flow": 1084.8
+   "intervalsBinding": 7,
+   "bindingNow": false,
+   "limit": 9354.4,
+   "flow": 4081.1
   }
  ]
 }
