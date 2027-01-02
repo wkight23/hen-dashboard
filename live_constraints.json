@@ -1,33 +1,46 @@
 {
- "fetchedUTC": "2027-01-01T21:46:00.029585Z",
- "latestSCED": "2027-01-01T14:55:18",
+ "fetchedUTC": "2027-01-02T02:15:21.360728Z",
+ "latestSCED": "2027-01-01T19:55:25",
  "intervalsInWindow": 12,
  "constraints": [
   {
-   "name": "2585_1",
-   "contingency": "DRAZSA89",
-   "from": "DOWNIES",
-   "to": "MOORE",
-   "kv": 138.0,
-   "shadowPrice": 36.36451,
-   "maxShadowPrice": 41.4324,
+   "name": "MIDW_OZONA1_1",
+   "contingency": "SWOLPAL8",
+   "from": "OZONA",
+   "to": "MIDW",
+   "kv": 69.0,
+   "shadowPrice": 262.1987,
+   "maxShadowPrice": 283.69412,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 114.9,
-   "flow": 114.9
+   "limit": 28.3,
+   "flow": 28.3
   },
   {
-   "name": "READIN_UVALDE1_1",
-   "contingency": "DRAZSA89",
-   "from": "UVALDE",
-   "to": "READING",
+   "name": "NLARSW_PILONC1_1",
+   "contingency": "DFOAVLO5",
+   "from": "NLARSW",
+   "to": "PILONCIL",
    "kv": 138.0,
-   "shadowPrice": 0.45256,
-   "maxShadowPrice": 0.47831,
-   "intervalsBinding": 4,
+   "shadowPrice": 25.90396,
+   "maxShadowPrice": 82.0023,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 141.1,
-   "flow": 141.1
+   "limit": 145.9,
+   "flow": 145.9
+  },
+  {
+   "name": "7T246_1",
+   "contingency": "MEUCJOH5",
+   "from": "ZORN",
+   "to": "LYTTON_S",
+   "kv": 345.0,
+   "shadowPrice": 12.25554,
+   "maxShadowPrice": 21.89062,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 1145.3,
+   "flow": 1145.3
   },
   {
    "name": "MATWAP39_A",
@@ -36,24 +49,11 @@
    "to": "WAP",
    "kv": 345.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 30.77787,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 1190.8,
-   "flow": 1145.5
-  },
-  {
-   "name": "UVALDE",
-   "contingency": "BASE CASE",
-   "from": "",
-   "to": "",
-   "kv": 0.0,
-   "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 275.4,
-   "flow": 265.7
+   "limit": 1190.9,
+   "flow": 1155.3
   },
   {
    "name": "HECKER_RESNIK1_1",
@@ -62,11 +62,37 @@
    "to": "RESNIK",
    "kv": 138.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 0.37027,
-   "intervalsBinding": 11,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 263.8,
-   "flow": 249.6
+   "limit": 273.8,
+   "flow": 248.2
+  },
+  {
+   "name": "BRUNI_69_1",
+   "contingency": "DFOAVLO5",
+   "from": "BRUNI",
+   "to": "BRUNI",
+   "kv": 138.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 35.9,
+   "flow": 35.1
+  },
+  {
+   "name": "E_PATA",
+   "contingency": "BASE CASE",
+   "from": "",
+   "to": "",
+   "kv": 0.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 12,
+   "bindingNow": true,
+   "limit": 690.2,
+   "flow": 605.2
   },
   {
    "name": "E_PASP",
@@ -75,24 +101,37 @@
    "to": "",
    "kv": 0.0,
    "shadowPrice": 0.0,
-   "maxShadowPrice": 8.63762,
-   "intervalsBinding": 12,
-   "bindingNow": true,
-   "limit": 708.9,
-   "flow": 606.7
-  },
-  {
-   "name": "BIGLAK_PHBL_T1_1",
-   "contingency": "SLGDSAP8",
-   "from": "BIGLAKE",
-   "to": "PHBL_TAP",
-   "kv": 69.0,
-   "shadowPrice": 0.0,
    "maxShadowPrice": 0,
    "intervalsBinding": 12,
    "bindingNow": true,
-   "limit": 37.4,
-   "flow": 29.3
+   "limit": 562.7,
+   "flow": 435.4
+  },
+  {
+   "name": "300__A",
+   "contingency": "DCPSES12",
+   "from": "TMPSW",
+   "to": "TMPCR",
+   "kv": 345.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 1,
+   "bindingNow": false,
+   "limit": 1280.9,
+   "flow": 950.2
+  },
+  {
+   "name": "MIDW_OZONA1_1",
+   "contingency": "SFTLMES8",
+   "from": "OZONA",
+   "to": "MIDW",
+   "kv": 69.0,
+   "shadowPrice": 0.0,
+   "maxShadowPrice": 0,
+   "intervalsBinding": 1,
+   "bindingNow": false,
+   "limit": 29.7,
+   "flow": 22.4
   }
  ]
 }
